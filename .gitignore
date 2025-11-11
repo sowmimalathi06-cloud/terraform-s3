@@ -12,3 +12,6 @@ override.tf.json
 
 
 .terraform/
+.terraform/
+*.tfstate
+*.tfstate.backup
